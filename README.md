@@ -48,4 +48,44 @@ On another note, airlines might want to keep their own capabilities in mind when
 
 
 ### Analysis II - Flight Delays by Month, Week, Hour
-..
+**Analysis II** examined departure & arrival delays of flights across multiple increments of time including by month, week, & hour. Data was aggregated both at an overall level & by airline carrier to look for general patterns & distinct, sometimes extreme instances. Through these analyses, an understanding in how flight patterns typically operate across different intervals of time can be retrieved, information with which can be used by travelers, airlines, & airports in preparing for efficient & optimized trips, operations, & experiences.  
+As was done in **Analysis I**, flights from SkyWest Airlines were excluded because there were so few of them.
+
+##### Monthly
+It was hypothesized that peoples' activity patterns, holidays, & weather are relevant factors concerning delays in flights at a monthly level. After consideration of these factors, it was surmised that delays in flights might be the most problematic between mid-November & mid-January.
+
+Findings from **Analysis I**, which examined departure & arrival delays across airlines on a monthly level, were referenced & used here. Across the 15 airlines that were evaluated, the following was observed regarding departure & arrival delays.
+- Departures were generally the most punctual in the first four months of the year, & they were also fairly punctual in May, July, & December. Conversely, they were generally the least punctual in June, September, October, & November.
+- Arrivals were generally the most punctual in January, June, July, & December. Conversely, they were generally the least punctual in March, May, October, & November.
+
+Based on these observations, airports seemed to be generally effective in deploying methods & resources to combat the aforementioned factors given that flights were generally more punctual in July, December, & January.
+
+##### Weekly
+Similar factors described at the monthly level would also be reasonably relevant on a weekly basis. This increment would theoretically allow for a greater degree of specificity than in the monthly analyses. In the data, there were 52 weeks of data.
+
+In terms of **departures**, it appeared that weeks 10, 26, 28, 29, 49, 51 struggled the most with flights departing on time, particularly weeks 26 & 51. Week 10 is the second week in March, weeks 26-29 span late June & early July, & weeks 49-51 are the weeks leading into Christmas.  
+These latter two periods generally encompass summer break for students & the holiday season in which people are often traveling for vacation, returning home from school, &/or visiting family. As such, airports generally receive more traffic which may lead to more disruptions & delays, as observed here. Additionally, weather may play a factor especially during weeks 49 & 51. More extreme conditions, whether it's hotter temperatures or cold, windy, precipitous weather, could also contribute to more flight delays.
+
+In terms of **arrivals**, it appeared that weeks 16, 24, 26, 29, 32, 49, 50, & 51 struggled the most with flights arriving on time, particularly weeks 26 & 49. Week 16 is mid-April, weeks 24-32 span mid-June into mid-August, & weeks 49-51 are the weeks leading into Christmas. As described previously, observing more delays in weeks 24-32 & 49-51 is reasonable because people have more of a reason to travel more during these times of the year.
+
+##### Hourly
+At an hourly level, flight-delay data is more likely to be impacted by daily trends & unforeseen circumstances like temporary technological problems or mechanical issues. On another note, departures earlier on in the day are less likely to be bogged down by previous flights & delays because less flights have happened. After consideration of these aspects, it was inferred that delays on an hourly level would be most prominent around mid-day & into the late afternoon or early evening. Moreover, delays in departures would precede those of arrivals slightly because the latter necessitate the former.  
+To focus on the most representative data, instances in which there were fewer than five scheduled departures/arrivals for a specific airline during a particular hour were excluded from the analyses.
+
+In terms of **departures**, it appeared that during a typical day, airlines generally experienced departure delays most often between 1 pm & 11 pm, particularly between 5 pm & 10 pm. Fortunately, these delays usually did not exceed ten minutes, but a few airlines were definitely more prone to delays than others.  
+As described previously, flights are more likely to experience delays later in the day because planes are often used in subsequent flights. If a disruption occurs in a plane's first flight of the day, then it is likely to impact every following flight it has. On top of this, more flights are scheduled as more people go about their day, & so these factors can snowball with one another & potentially lead to greater numbers of disruptions & delays. These reasonings may be relevant in why departure delays appeared to have occurred more often towards the late afternoon & early evening.
+
+In terms of **arrivals**, it appeared that during a typical day, airlines generally experienced arrival delays most often between midnight & 3 am & 5-8 pm, particularly between 12-3 am & 7 pm. Generally, these delays did not usually exceed 15 minutes, but a few airlines were definitely more prone to lengthy delays than others.  
+As was discussed with departures, observing more delays later in the day is logical because disruptions tend to result in more disruptions as more people go about their day & more flights, that are usually dependent on others, take place.
+
+#### Analysis II - Recommendations
+The three time levels analyzed in **Analysis II** encounter their own challenges when it comes to flights departing & arriving on time. Keeping relevant factors in mind that can contribute to disruptions in air travel across all of them can help airports, airlines, & travelers prepare for their respective experiences at airports & avoid such disruptions to the best of their ability.  
+
+Across longer periods (monthly & weekly), airlines & airports could allocate more resources & personnel at times when traffic & air travel is expected to be busier. This deployment of additional resources would be useful in keeping flights efficient & on track, thus leading to fewer disruptions & more pleasant experiences for all sides. Moreover, they might be more effective at handling problems that arise on a daily basis when they are greater in number.
+
+When it comes to addressing delays on a daily basis, given that the problems mentioned are more volatile, it can make preventing them more challenging. As such, a more optimal solution might involve development & working to ensure that crucial systems, equipment, & employees are effectively refined, well-maintained, & trained such that airlines & airports will be best prepared to handle these kinds of problems when they occur. Having more robust business strategies, systems, & equipment will help lessen delays & disruptions that could arise from problems like technological complications & mechanical issues.  
+On another note, another potential solution that could be utilized to combat hourly delays might be to allow some additional time in between arrivals & departures later in the day in anticipation of earlier delays; however, this could result in less flights, less customers, & less income which some airlines & airports may not be able to afford.
+
+
+### Analysis III - Flight Punctuality by Airport
+...
