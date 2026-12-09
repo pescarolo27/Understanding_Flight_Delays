@@ -88,4 +88,53 @@ On another note, another potential solution that could be utilized to combat hou
 
 
 ### Analysis III - Flight Punctuality by Airport
+**Analysis III** assessed departure & arrival delays of flights across individual airports to gain an understanding in how punctual they were across the US in 2023, thus giving an interpretation of an airport's general operational efficiency. Whether flights are consistently ahead of schedule or late, both can be problematic when it comes to punctuality. Similarly to **Analysis II**, such information can be used by travelers, airlines, & airports in preparing for & fostering efficient & optimized trips, operations, & experiences.  
+Of these 335,000-odd flights, there were 107 distinct airports. Aggregate statistics were compiled & evaluated to examine patterns in the delays of departures & arrivals across individual airports including the median, mean, standard deviation, & correlation.
+
+##### Departures
+There were only three airports from which the flights departed--Newark International Airport in Jew Jersey (EWR), John F Kennedy International Airport in New York (JFK), & La Guardia Airport in New York (LGA). These airports are within approximately 25 miles of each other. As such, it can be argued that their location & traffic volume are relatively similar, making for great comparisons in that their general proximity, location, population density, & traffic volume should be quite similar. In 2023, each airport saw more than 100,000 departures.
+
+From analyses of departures from these airports, it was apparent that they were fairly similar with only slight differences. The average departure delay of each was between 10-15 minutes, whereas the typical delay (median) was between one to three minutes _ahead_ of schedule. In terms of consistency, departures were the most consistent when they departed from LGA, whereas those out of EWR were the least consistent albeit by small amounts.  
+In looking at all of the metrics as a whole, flights that departed from JFK were slightly the most punctual & pleasant, whereas departures out of EWR were less so, potentially leading to less satisfaction.
+
+Correlation was used to explore potential relationships between departure delays of each airport with other numerical variables in the dataset particularly flight distance & air time. Ultimately, this statistic revealed no meaningful relationships between these variables for either of the three airports.
+
+##### Arrivals
+105 unique airports were designated as the destination of flights in the data. Instead of evaluating each individually, the airports that were the most & least punctual in terms of how early or late flights generally arrived, as well as those whose delays were the most & least consistent, were retrieved & examined.
+
+Of the representative airports with the most extreme arrival delays:
+- Flights arriving to CAE (Columbia, South Carolina), OKC (Oklahoma City, Oklahoma), TUL (Tulsa, Oklahoma) were typically **delayed the most** across the US in 2023. These airports recorded between 107-327 arrivals in 2023.
+- Flights arriving to TVC (Traverse City, Michigan), ILM (Wilmington, North Carolina), CRW (Charleston, West Virginia), & XNA (Bentonville, Arkansas) were typically the **furthest ahead** of schedule across the US in 2023. These airports recorded between 96-1,011 arrivals in 2023.
+
+Of the representative airports with the most or least consistent arrival delays:
+- Flights arriving to HNL (Honolulu, Hawaii), CAK (Akron, Ohio), BHM (Birmingham, Alabama), TVC (Traverse City, Michigan), & TUL (Tulsa, Oklahoma) were typically the **least consistent**. These airports recorded between 96-843 arrivals in 2023.
+- Flights arriving to SNA (Santa Ana, California) were typically the **most consistent**. 819 arrivals were recorded here in 2023.
+
+When it comes to the **most punctual** airports, 14 of the 105 airports, some of which are listed below, reported flights that typically arrived on time. Two airports recorded less than 250 arrivals (EYW saw 17, BZN saw 35).
+- Overall, the airports in Albuquerque (ABQ), Oakland (OAK), George Bush International in Houston (IAH), San Diego (SAN), & West Palm Beach (PBI) were among the **most punctual & most consistent**. Conversely, the airports in Akron (CAK), Knoxville (TYS), Milwaukee (MKE), Manchester (MHT), & Providence (PVD) were among the **most punctual & least consistent**.
+
+Again, correlation was used to search for meaningful relationships between typical arrival delays of airports & other numerical variables including flight distance & air time. Of airports that saw more than 100 arrivals in 2023, 11 of them had such a relationship, but the strongest one had a magnitude of only 0.40, which constitutes a small relationship.
+
+**Arrival Delays & Population**  
+Additional analyses were conducted between some of the more notable airports regarding their arrival delays & the populations of the areas they are in. By looking up the three-letter airport codes, the 2023 population of the metro area in which each airport resides in was obtained via the [United States Census Buereau](https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-cities-and-towns.html).
+
+The populations of the areas of the airports that were generally the most & least punctual were examined to determine whether they were an influential aspect when it comes to the punctuality of arrivals. Data was filtered to the airports with 100 or more flights & a typical arrival delay of either zero minutes or beyond three minutes. There were 17 such airports, 12 with a no typical arrival delay & five of more than three minutes. Each saw at least 107 arrivals in 2023.
+- The **most representative & most punctual** airports: ABQ (Albuquerque, New Mexico), OAK (Oakland, California), PVD (Providence, Rhode Island), TYS (Knoxville, Tennessee), CAK (Akron, Ohio), MHT (Manchester, New Hampshire), HOU (Houston, Texas), MKE (Milwaukee, Wisconsin), SAN (San Diego, California), PBI (West Palm Beach, Florida), IAH (Houston, Texas), & SFO (San Francisco, California).
+- The **most representative & least punctual** airports: XNA (Bentonville, Arkansas), CRW (Charleston, West Virginia), TUL (Tulsa, Oklahoma), OKC (Oklahoma City, Oklahoma), & CAE (Columbia, South Carolina).
+
+Based on these analyses, there may be a small relationship between population & arrival delays among the most & least punctual airports observed in 2023. Of these 17 airports, those in the four-most populated areas saw arrivals that typically arrived on time during the year. Moreover, airports in seven of the eight most populated areas were among the most punctual in terms of arrivals.  
+Furthermore, the two airports (of these 17) in the least populated areas were among the five least punctual airports; however, arrivals at these airports (XNA & CRW) were consistently ahead of schedule, which could be both beneficial & problematic for customers & airports in various respects. Additionally, the airports in three of the five least populated areas were among the least punctual in terms of arrivals including the second least punctual airport outright (CAE).
+
+#### Analysis III - Recommendations
+Ultimately, airlines & travelers will be more inclined to utilize airports that are more punctual, consistent, & experience fewer disruptions because they are more reliable & less volatile, thus leading to less stressful, more pleasant experiences. Regardless of the airport that airlines & travelers utilize, remaining diligent & aware of potential factors that can contribute to disruptions in airports & on flights should help them prepare for their respective experiences at airports & avoid disruptions to the best of their ability. If they are strongly motivated to utilize airports that are more consistent & more punctual, these findings might be relevant for them in terms of locating satisfactory settings.  
+Moreover, for airlines & airports, consistently reflecting upon, evaluating, & refining their own systems & practices will help keep them competitive & ensure more pleasant, fluid experiences for all involved parties.
+
+When it comes to departures, of the three airports with data, the differences in delays are fairly minimal. The clearest observation is that departure delays were the most troublesome for flights leaving from EWR, so airlines may prefer to depart from JFK or LGA instead if they desire the most prompt & punctual travel experiences. That being said, the minor differences may not be enough of an incentive for them to stop operating out of EWR. For airlines currently working with EWR, they (EWR itself) may benefit from evaluating their internal operations & systems & assessing what inconsistencies may be present between them & those of LGA & JFK, specifically when it comes to departures. In doing so, airlines that work with EWR could empower themselves to find insights & make changes to lessen disruptions & delays, thus leading to more pleasant experiences for all parties involved.
+
+When it comes to arrivals, the diversity of airports in the dataset implies larger disparities in resources & capabilities. Smaller airports will not necessarily be able to compete with larger ones. As such, airlines & airports could instead focus on optimizing their own practices, systems, & equipment which will likely prove beneficial for them in avoiding flight delays & disruptions, thus leading to more satisfaction & stronger business outcomes. Moreover, keeping in mind their own logistical & infrastructural resources & challenges can help airlines & airports prepare for disruptions & establish problem-solving strategies when they occur. For example, airports in particularly concentrated locations might be more challenging for pilots to land at which can lead to longer arrival delays. In such cases, allowing for more flexibility & having backup strategies in case arrivals encounter problems may lead to fewer disruptions & less stressful situations. On another note, airlines & airports that operate in more populated areas might be more motivated to accumulate more resources & develop to an appropriate scale such that they can effectively handle expected levels of traffic.
+
+In addition to the population data that was obtained, other variables could be incorporated into the analyses to further explore delay patterns across airports such as population density of the surrounding city/town, daily traffic that an airport handles, infrastructural aspects (i.e. the size of the airport, how many runways there are), & more.
+
+
+### Analysis IV - ...
 ...
