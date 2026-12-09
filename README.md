@@ -136,5 +136,16 @@ When it comes to arrivals, the diversity of airports in the dataset implies larg
 In addition to the population data that was obtained, other variables could be incorporated into the analyses to further explore delay patterns across airports such as population density of the surrounding city/town, daily traffic that an airport handles, infrastructural aspects (i.e. the size of the airport, how many runways there are), & more.
 
 
-### Analysis IV - ...
+### Analysis IV - Predicting Departure Delays of Flights
+**Analysis IV** utilized machine learning methods to build a classification model that predicted whether flights would experience a delay of 15 minutes of more in their departure. Building such a model can be useful in uncovering deeper relationships between the many variables in the dataset, specifically those that relate to departure delays. In combination with the analyses & findings from **Analyses I-III**, results of this model can potentially establish additional credibility in the obtained insights & their validity.  
+A random forest classification model was chosen because of its proficiency in handling large datasets whose variables are not linearly related. Hyperparameter tuning was performed using a random search cross-validation technique to try & elevate the predictive performance of the model.  
+The feature variables that were utilized include:
+- The month of the departure, the week, the day of the week, the day, the scheduled departure time, the scheduled arrival time, the airline, the origin & destination airports, the route (the specific origin-destination route), the air time, the flight distance, the scheduled departure hour, & the scheduled departure minute.
+
+In the dataset itself, about 22% of the flights had such a delay (72,914 of 336,776).
+
+The resulting model correctly predicted about 80% of the flights it was tested on as to whether they would experience a delay of 15 or more minutes at departure. To improve the predictive capabilities of this model, additional hyperparameter tuning could be done, but doing so would require more time & computational resources. Additionally, using different subsets of feature variables could improve predictive performance.
+
+
+### Analysis V - ...
 ...
