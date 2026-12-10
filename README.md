@@ -144,7 +144,7 @@ The feature variables that were utilized include:
 
 In the dataset itself, about 22% of the flights had such a delay (72,914 of 336,776).
 
-The resulting model correctly predicted about 80% of the flights it was tested on as to whether they would experience a delay of 15 or more minutes at departure. To improve the predictive capabilities of this model, additional hyperparameter tuning could be done, but doing so would require more time & computational resources. Additionally, using different subsets of feature variables could improve predictive performance.
+The resulting model correctly predicted about 80% of the flights it was tested on as to whether they would experience a delay of 15 or more minutes at departure. To improve the predictive capabilities of this model, additional hyperparameter tuning could be done, but doing so would require more time & computational resources. Additionally, using different subsets of feature variables could improve predictive performance. Analyses of feature importances could help determine more effective subsets.
 
 
 ### Analysis V - ...
