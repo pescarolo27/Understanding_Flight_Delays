@@ -6,7 +6,7 @@ By identifying delay patterns, predicting delays, and uncovering the factors tha
 **The Data:** Two datasets were provided & used. `flights.csv` includes various details of over 330,000 flights that took place in 2023, & `airline_carrier _codes.csv` contains some metadata concerning the full name of an airline. They can be linked using the airline company codes.  
 A couple of external sites were used to compile additional contextual information, specifically the full names of airports & metro-area populations from 2023. The exact sources can be found in the **Sources** section at the end of the project.
 
-This project, completed in April, 2025, was part of a competition on _DataCamp_. The .ipynb file is about 59 MB which is greater than the allowed file size in GitHub. Instead, a .html file was uploaded. Moreover, the main dataset, which can be accessed [here](https://www.kaggle.com/datasets/mahoora00135/flights/data) was also too large to be stored on GitHub.  
+This project, completed in April, 2025, was part of a competition on _DataCamp_. The .ipynb file is about 59 MB which is greater than the allowed file size in GitHub. Instead, a .html file was uploaded. Moreover, the main dataset, which can be accessed [here](https://www.kaggle.com/datasets/mahoora00135/flights/data), was also too large to be stored on GitHub.  
 Given the length of the analyses in the project, the summary below is relatively brief. For a more extensive summary of the findings & recommendations, reference the full project file.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
